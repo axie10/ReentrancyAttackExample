@@ -19,9 +19,10 @@ contract SimpleBank {
     //     if (userBalance[msg.sender] < 1 ether) revert InsufficientFunds();
     //     if (address(this).balance <= 0) revert ContractNotFunds();
 
-    //     userBalance[msg.sender] -= amount;
+    //     uint256 balance =  userBalance[msg.sender];
+    //     userBalance[msg.sender] = 0;
 
-    //     (bool success, ) = msg.sender.call{value: amount}("");
+    //     (bool success, ) = msg.sender.call{value: balance}("");
     //     require(success, "transaction failed");
     // }
 
